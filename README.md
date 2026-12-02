@@ -14,7 +14,7 @@ Now I'm working on making RAG systems **verifiable and trustworthy**, using spec
 
 ## Featured Projects
 
-* [**ipas-learning-hub**](https://github.com/Cheryl33990/ipas-learning-hub): A local RAG system that cites every answer sentence back to the exact PDF page and version. With BM25 + BGE-M3 hybrid retrieval (RRF), it reached **87.9%** accuracy on 248 official exam questions, compared with **82.3%** for BM25 alone. It also includes an observability workbench built with React and FastAPI.
+* [**ipas-learning-hub**](https://github.com/Cheryl33990/ipas-learning-hub): A local RAG system with citation checks and links to source PDF pages. On 631 held-out official iPAS exam questions, hybrid retrieval (BM25 + BGE-M3, fused with RRF) reached **86.2% multiple-choice accuracy** versus **81.1%** for BM25 alone, a gain of **5.07 percentage points**. A React + FastAPI workbench lets users compare retrieval results and inspect the evidence behind answers.
 * [**problem-def-template**](https://github.com/Cheryl33990/problem-def-template): A method for AI-assisted development that starts from a vague problem and moves forward on evidence: briefs, acceptance criteria, ADRs and CI-checked docs. Available in EN and 繁中.
 * [**ascii-sakura**](https://github.com/Cheryl33990/ascii-sakura): A cherry-blossom canal drawn in ASCII. It's a seeded particle simulation on Canvas 2D with zero dependencies, made just for fun 🌸
 
